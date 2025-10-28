@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "28190215557",
+    "project_id": "airsafe-d9285",
+    "storage_bucket": "airsafe-d9285.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:28190215557:android:85afeea884ce2b73fc08ec",
+        "android_client_info": {
+          "package_name": "com.example.airsafe"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDUjeEn9VRA9tZiKHWA0toEKVZ3XBoqba8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
